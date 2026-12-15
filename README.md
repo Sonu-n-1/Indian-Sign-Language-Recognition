@@ -1,4 +1,4 @@
-# IndiSignLang -- Indian Sign Language Recognition
+# Indian Sign Language Recognition
 
 A deep-learning project that classifies Indian Sign Language (ISL)
 hand-sign images into their corresponding sign labels. The project
