@@ -37,7 +37,7 @@ The notebook output shared for this run showed:
 
   Test accuracy                                                    99.33%
 
-  Incorrect prediction rate                                         0.80%
+  Incorrect prediction rate                                         0.60%
 
   Images flagged for review at a                       Approximately 1.3%
   0.60 confidence threshold      
